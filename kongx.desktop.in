@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=KongX
+Comment=Run Photoshop 2020 with Wine
+Exec="@PREFIX@/bin/kongx"
+Icon=kongx
+Terminal=false
+Categories=Graphics;
+Keywords=Wine;Photoshop;KongX;

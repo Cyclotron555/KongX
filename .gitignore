@@ -1,0 +1,11 @@
+/build/
+*.log
+*.reg
+*.exe
+
+# Local collaboration notes and runtime data
+/CLAUDE.md
+/wineprefix/
+/drive_c/
+*.psd
+*.psb
